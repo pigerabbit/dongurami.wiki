@@ -2,7 +2,7 @@
 Welcome to the Donggurami wiki!
 
 ## 기술 문서
-- [API Reference](API Reference)
+- [API Reference](API_Reference)
 - [시스템 아키텍처](시스템 아키텍처)
 - [ERD](ERD)
 - [스타일 가이드](스타일 가이드)
